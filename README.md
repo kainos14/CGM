@@ -6,7 +6,7 @@ Myung-Kyu Yi, Sungjun Hong, Dokyoon Kim, Jongshill Lee, Jeyeon Lee, and In Young
 
 We analyzed **1,155 meals from 22 participants** by pairing meal logs with continuous glucose monitoring (CGM) readings. Adding each participant’s other meals to the training data reduced mean absolute error for peak glucose, glucose rise, and incremental area under the curve (iAUC). For iAUC, 19 of 22 participants had higher R².
 
-> **Code availability** — We plan to release the analysis code in this repository.
+> **Code availability** - model.py
 
 ## Study design
 
