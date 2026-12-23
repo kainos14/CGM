@@ -12,17 +12,6 @@ We analyzed **1,155 meals from 22 participants** by pairing meal logs with conti
 
 ![Overview](assets/overview.png)
 
-*The glucose trace and five-day example are schematic. We held out all eligible meals from one participant on the same day.*
-
-<details>
-<summary>View Figure 1 from the manuscript</summary>
-
-![Original workflow from meal logging and CGM pairing through feature extraction, model fitting and leave-one-day-out evaluation.](assets/overview.png)
-
-In the blend equation shown in Figure 1, the term labeled “cross” refers to the **cross+union** estimate. Both blends combine the joint and personal-only estimates.
-
-</details>
-
 ### From meal logs to glucose responses
 
 Cleaning and combining 2,224 log entries yielded 1,472 meals. Of these, 1,155 had at least two CGM readings before the meal and four in the response window.
