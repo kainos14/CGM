@@ -71,10 +71,8 @@ The Samsung Medical Center Institutional Review Board approved the study (SMC 20
 
 ```bibtex
 @unpublished{yiPersonalMealCGM,
-  author = {Yi, Myung-Kyu and Hong, Sungjun and Kim, Dokyoon and
-            Lee, Jongshill and Lee, Jeyeon and Kim, In Young},
-  title  = {Value of Personal Meal--{CGM} Records for Retrospective Estimation
-            of Postprandial Glucose Responses},
+  author = {Myung-Kyu Yi, Sungjun Hong, Dokyoon Kim, Jongshill Lee, Jeyeon Lee, and In Young Kim},
+  title  = {Personalized Estimation of Postprandial Glucose Responses Using Real-World Meal Logs and Continuous Glucose Monitoring Data},
   note   = {Manuscript}
 }
 ```
