@@ -10,7 +10,7 @@ We analyzed **1,155 meals from 22 participants** by pairing meal logs with conti
 
 ## Study design
 
-![Overview](assets/workflow.png)
+![Overview](assets/overview.png)
 
 *The glucose trace and five-day example are schematic. We held out all eligible meals from one participant on the same day.*
 
