@@ -10,7 +10,7 @@ We analyzed **1,155 meals from 22 participants** by pairing meal logs with conti
 
 ## Study design
 
-![A glucose trace illustrates peak, rise and positive iAUC. One day is held out. Cross-only uses the other 21 participants, personal-only uses the remaining days of the same participant, and cross+union uses both pools. The blends combine cross+union and personal-only estimates.](assets/meal-cgm-workflow.png)
+![Overview](assets/workflow.png)
 
 *The glucose trace and five-day example are schematic. We held out all eligible meals from one participant on the same day.*
 
