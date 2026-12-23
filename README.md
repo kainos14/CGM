@@ -1,4 +1,4 @@
-# Value of Personal Meal–CGM Records for Retrospective Estimation of Postprandial Glucose Responses
+# Personalized Estimation of Postprandial Glucose Responses Using Real-World Meal Logs and Continuous Glucose Monitoring Data
 
 Myung-Kyu Yi, Sungjun Hong, Dokyoon Kim, Jongshill Lee, Jeyeon Lee, and In Young Kim
 
